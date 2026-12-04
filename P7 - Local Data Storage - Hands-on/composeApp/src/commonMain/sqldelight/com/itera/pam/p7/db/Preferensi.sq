@@ -4,7 +4,9 @@ CREATE TABLE Preferensi (
 );
 
 selectByKey:
-SELECT prefValue FROM Preferensi WHERE key = ?;
+SELECT prefValue FROM Preferensi
+WHERE key = ?;
 
 upsert:
-INSERT OR REPLACE INTO Preferensi(key, prefValue) VALUES (?, ?);
+INSERT OR REPLACE INTO Preferensi(key, prefValue)
+VALUES (?, ?);
