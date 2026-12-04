@@ -5,10 +5,13 @@ CREATE TABLE Catatan (
 );
 
 selectAll:
-SELECT * FROM Catatan ORDER BY id DESC;
+SELECT * FROM Catatan
+ORDER BY id DESC;
 
 insertCatatan:
-INSERT INTO Catatan(judul, isi) VALUES (?, ?);
+INSERT INTO Catatan(judul, isi)
+VALUES (?, ?);
 
 deleteById:
-DELETE FROM Catatan WHERE id = ?;
+DELETE FROM Catatan
+WHERE id = ?;
